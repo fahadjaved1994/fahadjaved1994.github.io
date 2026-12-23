@@ -154,6 +154,7 @@ function footer() {
   </a>
 
   <script src="/assets/js/main.js" defer></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "082d0c97d7b54622a0463dc07e31a89b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 `;
