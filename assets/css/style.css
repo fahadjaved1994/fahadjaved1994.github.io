@@ -1216,12 +1216,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .footer__nav a { width: fit-content; color: rgba(255, 255, 255, .78); text-decoration: none; font-size: 15px; transition: color .2s; }
 .footer__nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .footer__nav .footer__more { margin-top: 4px; color: #c9c6ff; font-weight: 600; }
-.footer__word {
-  font-size: clamp(56px, 12.4vw, 178px); font-weight: 700; line-height: .82; letter-spacing: -.055em; white-space: nowrap; text-align: center;
-  background: linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .02) 85%);
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-  user-select: none; overflow: hidden;
-}
 .footer__bottom { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 22px; padding-bottom: 28px; border-top: 1px solid rgba(255, 255, 255, .1); color: rgba(255, 255, 255, .55); font-size: 14px; }
 .footer__up { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .16); text-decoration: none; color: rgba(255, 255, 255, .85); transition: background .2s, color .2s; }
 .footer__up:hover { background: #fff; color: #0c0b16; }

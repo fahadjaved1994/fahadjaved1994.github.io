@@ -139,7 +139,6 @@ ${FOOTER_CASES.map((slug) => `        <a href="/work/${slug}/">${esc(bySlug[slug
         <a href="${GITHUB}" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
-    <div class="container footer__word" aria-hidden="true">Fahad Javed</div>
     <div class="container footer__bottom">
       <p>© <span id="year">2026</span> Fahad Javed · Full-stack &amp; AI developer</p>
       <a class="footer__up" href="#">Back to top <span aria-hidden="true">↑</span></a>
