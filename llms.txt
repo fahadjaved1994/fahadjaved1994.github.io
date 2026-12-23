@@ -1,0 +1,32 @@
+# Fahad Javed
+
+> Senior full-stack and AI developer in Lahore, Pakistan (remote, worldwide). 6+ years, 35+ apps shipped for clients in Canada, the US, the UK and the Gulf. React, Next.js, Node.js, Express.js, React Native, AWS, and RAG / LLM apps with OpenAI, Anthropic Claude and AWS Bedrock.
+
+- Website: https://fahadjaved.is-a.dev/
+- Email: fahadjaved1994@gmail.com
+- Hire: https://www.upwork.com/freelancers/~01bd0ed2c5cd6a64ed
+- LinkedIn: https://www.linkedin.com/in/fahadjaved94
+- GitHub: https://github.com/fahadjaved1994
+
+## Services
+- [AI & RAG development](https://fahadjaved.is-a.dev/services/ai-rag-development/): Hire an AI developer for RAG apps, document AI and LLM features with OpenAI, Claude, AWS Bedrock, pgvector and Node.js, proven on 5 GB case files.
+- [Web apps & SaaS](https://fahadjaved.is-a.dev/services/web-app-development/): Hire a full stack developer for websites, web apps and SaaS: React and Next.js front ends, Node.js and Express.js APIs, MySQL or PostgreSQL, Stripe and AWS.
+- [Mobile apps](https://fahadjaved.is-a.dev/services/mobile-app-development/): Hire a mobile app developer for iOS and Android: React Native apps with camera scanning, Stripe payments, push notifications, chat and store releases.
+- [Payments & integrations](https://fahadjaved.is-a.dev/services/payments-integrations/): Stripe subscriptions, metered and seat billing, webhooks, Shopify and Wix apps, Twilio, Google APIs and JazzCash, built by a senior Node.js developer.
+
+## Case studies
+- [Mehfil Invites](https://fahadjaved.is-a.dev/work/mehfil-invites/): How I built Mehfil Invites, a Next.js, Node.js, Express.js and MySQL SaaS for animated Pakistani wedding invitations with RSVP, WhatsApp sharing and SEO.
+- [AI Legal-Tech Platform](https://fahadjaved.is-a.dev/work/ai-legal-tech-platform/): A legal intelligence SaaS I built from scratch: RAG with pgvector hybrid search, OpenAI and Claude, OCR, transcription and SQS pipelines for 5 GB case files.
+- [Nimble](https://fahadjaved.is-a.dev/work/nimble/): Nimble is a camera-based grocery self-checkout and pickup app for Canada that I built with React Native, TypeScript, AWS Lambda, MongoDB and Stripe.
+- [HomeMatchX](https://fahadjaved.is-a.dev/work/homematchx/): HomeMatchX is an AI-assisted real estate platform for offers, negotiation, matching and inspections, built with React, Firebase, OpenAI, Stripe and Twilio.
+- [Gulf Workers](https://fahadjaved.is-a.dev/work/gulf-workers/): Gulf Workers connects job seekers with employers across the GCC through job and worker ads, with a website and React Native apps for iOS and Android.
+- [Qoverr Me & Qoverr Broker](https://fahadjaved.is-a.dev/work/qoverr/): Qoverr Me and Qoverr Broker are React Native insurance marketplace apps: customers request cover, brokers send quotes, and both sides chat in real time.
+- [OneClick Couture](https://fahadjaved.is-a.dev/work/oneclick-couture/): OneClick Couture is a luxury fashion discovery app for iOS and Android with designer storefronts, search, filters and wishlists, built with React Native.
+- [Goodszilla](https://fahadjaved.is-a.dev/work/goodszilla/): Goodszilla adds charitable giving to online and in-store checkout. I worked on its Canadian and UK websites and its mobile app with React and React Native.
+- [Probate Shepherd](https://fahadjaved.is-a.dev/work/probate-shepherd/): Probate Shepherd helps families find probate attorneys by ZIP code. Built with Next.js, React, Redux, AWS Lambda, Amplify, Stripe memberships and Google Maps.
+- [Provivi](https://fahadjaved.is-a.dev/work/provivi/): Front-end work on the Provivi website: pheromone-based crop protection, product catalogue, science, farmer stories and news in several languages.
+- [Sellsgram](https://fahadjaved.is-a.dev/work/sellsgram/): Sellsgram is a marketplace for Instagram sellers where shoppers follow sellers in subscription groups and browse their products in one feed, built with React.
+- [Janadhi & Company](https://fahadjaved.is-a.dev/work/janadhi/): A fast, search-friendly website for a managed IT, cabling and security company in Ogden, Utah, built with HTML5, CSS3 and JavaScript.
+- [DM Book](https://fahadjaved.is-a.dev/work/dm-book/): DM Book is a Google Contacts sync and cleanup SaaS with Stripe seat billing for a Canadian client, built with Next.js, Node.js, Express.js and MySQL.
+- [TryMe Now](https://fahadjaved.is-a.dev/work/tryme-now/): TryMe Now is a Shopify app where shoppers try clothes on their own photo, built with Gemini image generation, Node.js, Express.js, MySQL and Shopify billing.
+- [Yureka Media](https://fahadjaved.is-a.dev/work/yureka-media/): Yureka Media is a location-based advertising and fleet platform: advertiser portal, admin, driver and ad-display apps on AWS serverless, with Gemini vision.
