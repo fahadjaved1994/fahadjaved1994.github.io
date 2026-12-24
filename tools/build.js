@@ -84,7 +84,7 @@ function header() {
 }
 
 // The footer is shared by every page, including index.html (see refreshHomeFooter).
-const FOOTER_CASES = ["mehfil-invites", "ai-legal-tech-platform", "nimble", "homematchx", "gulf-workers", "tryme-now"];
+const FOOTER_CASES = ["ai-legal-tech-platform", "mehfil-invites", "nimble", "homematchx", "gulf-workers", "tryme-now"];
 const ICONS = {
   mail: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.5 4.5h17A1.5 1.5 0 0 1 22 6v12a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18V6a1.5 1.5 0 0 1 1.5-1.5zm.5 3V17.5h16V7.5l-7.4 5a1 1 0 0 1-1.2 0L4 7.5zm1.6-1L12 10.8l6.4-4.3H5.6z"/></svg>',
   wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg>',
@@ -217,7 +217,7 @@ function heroVisual(p) {
       </div>`;
     case "browser": {
       const im = p.images[0];
-      return `<div class="cs-visual cs-visual--browser"><div class="cs-browser"><div class="cs-browser__bar"><i></i><i></i><i></i><span>${esc(p.links[0][1].replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</span></div><img src="/${im[0]}" alt="${esc(im[1])}" width="${im[2]}" height="${im[3]}"></div></div>`;
+      return `<div class="cs-visual cs-visual--browser"><div class="cs-browser"><div class="cs-browser__bar"><i></i><i></i><i></i><span>${esc(p.barLabel || p.links[0][1].replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</span></div><img src="/${im[0]}" alt="${esc(im[1])}" width="${im[2]}" height="${im[3]}"></div></div>`;
     }
     default:
       return `<div class="cs-visual cs-visual--spec"><div class="cs-spec">
@@ -301,10 +301,10 @@ function projectPage(p) {
     <section class="container section cs-gallery">
       <div class="section__head reveal">
         <p class="chip-label"><span class="dot dot--dark" aria-hidden="true"></span>Screens</p>
-        <h2>${p.galleryPhones ? "What guests see on their phone" : "From the live product"}</h2>
+        <h2>${esc(p.galleryTitle || (p.galleryPhones ? "What guests see on their phone" : "From the live product"))}</h2>
       </div>
       <div class="cs-shots${p.galleryPhones ? " cs-shots--phones" : ""}">
-        ${gallery.map((im) => `<figure class="reveal"><img src="/${im[0]}" alt="${esc(im[1])}" loading="lazy"${p.galleryPhones ? ' width="600" height="1298"' : ' width="1200" height="622"'}><figcaption>${esc(im[1])}</figcaption></figure>`).join("\n        ")}
+        ${gallery.map((im) => `<figure class="reveal"><img src="/${im[0]}" alt="${esc(im[1])}" loading="lazy"${im[2] ? ` width="${im[2]}" height="${im[3]}"` : p.galleryPhones ? ' width="600" height="1298"' : ' width="1200" height="622"'}><figcaption>${esc(im[1])}</figcaption></figure>`).join("\n        ")}
       </div>
     </section>`
     : "";
@@ -502,7 +502,7 @@ ${header()}
         <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Work</li></ol></nav>
         <p class="cs-kicker">${projects.length} case studies</p>
         <h1>Web, mobile and AI products I have built</h1>
-        <p class="cs-lead">From my own SaaS to AI platforms and apps on the App Store and Google Play: what each product does, what I built, and the stack behind it.</p>
+        <p class="cs-lead">From AI platforms and SaaS products to apps on the App Store and Google Play: what each product does, what I built, and the stack behind it.</p>
       </div>
     </section>
 

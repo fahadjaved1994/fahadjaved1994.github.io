@@ -15,10 +15,12 @@
 - [Payments & integrations](https://fahadjaved.is-a.dev/services/payments-integrations/): Stripe subscriptions, metered and seat billing, webhooks, Shopify and Wix apps, Twilio, Google APIs and JazzCash, built by a senior Node.js developer.
 
 ## Case studies
-- [Mehfil Invites](https://fahadjaved.is-a.dev/work/mehfil-invites/): How I built Mehfil Invites, a Next.js, Node.js, Express.js and MySQL SaaS for animated Pakistani wedding invitations with RSVP, WhatsApp sharing and SEO.
 - [AI Legal-Tech Platform](https://fahadjaved.is-a.dev/work/ai-legal-tech-platform/): A legal intelligence SaaS I built from scratch: RAG with pgvector hybrid search, OpenAI and Claude, OCR, transcription and SQS pipelines for 5 GB case files.
+- [Mehfil Invites](https://fahadjaved.is-a.dev/work/mehfil-invites/): How I built Mehfil Invites, a Next.js, Node.js, Express.js and MySQL SaaS for animated Pakistani wedding invitations with RSVP, WhatsApp sharing and SEO.
 - [Nimble](https://fahadjaved.is-a.dev/work/nimble/): Nimble is a camera-based grocery self-checkout and pickup app for Canada that I built with React Native, TypeScript, AWS Lambda, MongoDB and Stripe.
 - [HomeMatchX](https://fahadjaved.is-a.dev/work/homematchx/): HomeMatchX is an AI-assisted real estate platform for offers, negotiation, matching and inspections, built with React, Firebase, OpenAI, Stripe and Twilio.
+- [AI Call Analytics Platform](https://fahadjaved.is-a.dev/work/ai-call-analytics-platform/): An AI call analytics platform: transcripts split by speaker, Gemini summaries, mood, quality checks, alerts and a public API. React, Node.js, Express.js, MySQL.
+- [Cloud Phone System](https://fahadjaved.is-a.dev/work/cloud-phone-system/): A cloud phone system on Twilio and Telnyx: voice menu, extension lookup, call forwarding, recording and webhooks, with a React and Node.js admin panel.
 - [Gulf Workers](https://fahadjaved.is-a.dev/work/gulf-workers/): Gulf Workers connects job seekers with employers across the GCC through job and worker ads, with a website and React Native apps for iOS and Android.
 - [Qoverr Me & Qoverr Broker](https://fahadjaved.is-a.dev/work/qoverr/): Qoverr Me and Qoverr Broker are React Native insurance marketplace apps: customers request cover, brokers send quotes, and both sides chat in real time.
 - [OneClick Couture](https://fahadjaved.is-a.dev/work/oneclick-couture/): OneClick Couture is a luxury fashion discovery app for iOS and Android with designer storefronts, search, filters and wishlists, built with React Native.

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://fahadjaved.is-a.dev/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/og-image.png</image:loc></image:image>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/mehfil/open/neelam-mahal.webp</image:loc></image:image>
@@ -11,32 +11,37 @@
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/services/ai-rag-development/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/services/web-app-development/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/services/mobile-app-development/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/services/payments-integrations/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://fahadjaved.is-a.dev/work/ai-legal-tech-platform/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://fahadjaved.is-a.dev/work/mehfil-invites/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/mehfil/open/neelam-mahal.webp</image:loc></image:image>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/mehfil/neelam-open.webp</image:loc></image:image>
@@ -50,26 +55,36 @@
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/mehfil/neelam-s7.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://fahadjaved.is-a.dev/work/ai-legal-tech-platform/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://fahadjaved.is-a.dev/work/nimble/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/apps/nimble-home.webp</image:loc></image:image>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/apps/nimble-checkout.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/homematchx/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/homematchx-dashboard.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://fahadjaved.is-a.dev/work/ai-call-analytics-platform/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/ai-call-analytics-screen.webp</image:loc></image:image>
+    <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/ai-call-analytics-call.webp</image:loc></image:image>
+    <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/ai-call-analytics-pipeline.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://fahadjaved.is-a.dev/work/cloud-phone-system/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/cloud-phone-system-screen.webp</image:loc></image:image>
+    <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/cloud-phone-system-calls.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://fahadjaved.is-a.dev/work/gulf-workers/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/apps/gulf-workers-1.webp</image:loc></image:image>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/apps/gulf-workers-2.webp</image:loc></image:image>
@@ -77,61 +92,61 @@
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/qoverr/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/apps/qoverr-1.webp</image:loc></image:image>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/apps/qoverr-2.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/oneclick-couture/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/apps/oneclick-1.webp</image:loc></image:image>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/apps/oneclick-2.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/goodszilla/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/goodszilla.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/probate-shepherd/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/probate-shepherd.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/provivi/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/provivi.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/sellsgram/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/sellsgram.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/janadhi/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://fahadjaved.is-a.dev/assets/img/work/janadhi.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/dm-book/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/tryme-now/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://fahadjaved.is-a.dev/work/yureka-media/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
