@@ -9,10 +9,10 @@
 - GitHub: https://github.com/fahadjaved1994
 
 ## Services
-- [AI & RAG development](https://fahadjaved.is-a.dev/services/ai-rag-development/): Hire an AI developer for RAG apps, document AI and LLM features with OpenAI, Claude, AWS Bedrock, pgvector and Node.js, proven on 5 GB case files.
-- [Web apps & SaaS](https://fahadjaved.is-a.dev/services/web-app-development/): Hire a full stack developer for websites, web apps and SaaS: React and Next.js front ends, Node.js and Express.js APIs, MySQL or PostgreSQL, Stripe and AWS.
-- [Mobile apps](https://fahadjaved.is-a.dev/services/mobile-app-development/): Hire a mobile app developer for iOS and Android: React Native apps with camera scanning, Stripe payments, push notifications, chat and store releases.
-- [Payments & integrations](https://fahadjaved.is-a.dev/services/payments-integrations/): Stripe subscriptions, metered and seat billing, webhooks, Shopify and Wix apps, Twilio, Google APIs and JazzCash, built by a senior Node.js developer.
+- [AI & RAG development](https://fahadjaved.is-a.dev/services/ai-rag-development/): AI & RAG developer in Lahore, Pakistan: document chat with cited answers, LLM features and document AI with OpenAI, Claude, AWS Bedrock and pgvector.
+- [Web apps & SaaS](https://fahadjaved.is-a.dev/services/web-app-development/): Full stack web developer in Lahore, Pakistan: websites, web apps and SaaS with React, Next.js, Node.js and Express.js, MySQL or PostgreSQL, Stripe and AWS.
+- [Mobile apps](https://fahadjaved.is-a.dev/services/mobile-app-development/): Mobile app developer in Lahore, Pakistan: React Native apps for iOS and Android with payments, camera scanning, chat, push notifications and store releases.
+- [Payments & integrations](https://fahadjaved.is-a.dev/services/payments-integrations/): Payment and API integration developer in Lahore, Pakistan: Stripe subscriptions and webhooks, Shopify and Wix apps, Twilio, Google APIs and JazzCash.
 
 ## Case studies
 - [AI Legal-Tech Platform](https://fahadjaved.is-a.dev/work/ai-legal-tech-platform/): A legal intelligence SaaS I built from scratch: RAG with pgvector hybrid search, OpenAI and Claude, OCR, transcription and SQS pipelines for 5 GB case files.

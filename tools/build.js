@@ -384,9 +384,27 @@ ${footer()}`;
 
 /* ---------------- service page ---------------- */
 
+// Service text in site-data.js may use [label](/path) for links.
+const LINK_RE = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+const rich = (t) => esc(t).replace(LINK_RE, (_, label, u) => `<a href="${u}"${linkAttrs(u)}>${label}</a>`);
+const plain = (t) => String(t).replace(LINK_RE, "$1");
+// "AI & RAG development" -> "AI & RAG development", "Web apps & SaaS" -> "web apps & SaaS" (keeps acronyms)
+const lowerName = (n) => n.split(" ").map((w) => (/[A-Z].*[A-Z]/.test(w) ? w : w.toLowerCase())).join(" ");
+const ABROAD_FAQ = ["I am outside Pakistan. Can we still work together?", "Yes. I am based in Lahore, Pakistan and work remotely with clients in Canada, the United States, the United Kingdom and the Gulf. I share progress in writing, set up calls at times that suit your time zone, and you can hire me directly or through Upwork."];
+const GLANCE = [["Based in", "Lahore, Pakistan"], ["Works with", "Clients worldwide, remotely"], ["Experience", "6+ years, 35+ apps shipped"], ["Hire", "Directly or on Upwork"], ["Reply", "Within 24 hours"]];
+const ROCKET = `<svg class="bi bi--rocket" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>`;
+const SERVICE_ICONS = {
+  "ai-rag-development": `<svg class="bi bi--sparkles" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M3 5h4"/><path d="M19 17v4"/><path d="M17 19h4"/></svg>`,
+  "web-app-development": `<svg class="bi bi--monitor" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>`,
+  "mobile-app-development": `<svg class="bi bi--phone" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg>`,
+  "payments-integrations": `<svg class="bi bi--card" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg>`,
+};
+
 function servicePage(s) {
   const url = `${SITE}/services/${s.slug}/`;
   const image = SITE + "/assets/img/og-image.png";
+  const faqs = [...s.faqs, ABROAD_FAQ];
+  const others = services.filter((o) => o.slug !== s.slug);
   const jsonld = [
     { "@type": "WebPage", "@id": url + "#webpage", url, name: s.title, description: s.description, isPartOf: { "@id": SITE + "/#website" }, inLanguage: "en", dateModified: TODAY },
     breadcrumbs([["Home", SITE + "/"], [s.name, url]]),
@@ -398,7 +416,7 @@ function servicePage(s) {
       description: s.lead,
       url,
       provider: personRef,
-      areaServed: "Worldwide",
+      areaServed: [{ "@type": "City", name: "Lahore" }, { "@type": "Country", name: "Pakistan" }, "Worldwide"],
       availableChannel: { "@type": "ServiceChannel", serviceUrl: SITE + "/#contact" },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
@@ -408,7 +426,7 @@ function servicePage(s) {
     },
     {
       "@type": "FAQPage",
-      mainEntity: s.faqs.map((f) => ({ "@type": "Question", name: f[0], acceptedAnswer: { "@type": "Answer", text: f[1] } })),
+      mainEntity: faqs.map((f) => ({ "@type": "Question", name: plain(f[0]), acceptedAnswer: { "@type": "Answer", text: plain(f[1]) } })),
     },
   ];
   const work = s.projects.map((slug) => bySlug[slug]).filter(Boolean);
@@ -422,7 +440,7 @@ ${header()}
       <div class="container container--wide cs-hero__grid">
         <div class="cs-hero__copy">
           <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/#services">Services</a></li><li aria-current="page">${esc(s.name)}</li></ol></nav>
-          <p class="cs-kicker">Service · Remote, worldwide</p>
+          <p class="cs-kicker">Service · Lahore, Pakistan · Remote worldwide</p>
           <h1>${esc(s.h1)}</h1>
           <p class="cs-lead">${esc(s.lead)}</p>
           <div class="cs-cta">
@@ -439,6 +457,31 @@ ${header()}
       </div>
     </section>
 
+    <section class="container cs-main">
+      <div class="cs-grid">
+        <article class="cs-article svc-article">
+          ${s.intro.map(([h, paras, list]) => `<h2>${esc(h)}</h2>
+          ${paras.map((p) => `<p>${rich(p)}</p>`).join("\n          ")}${list ? `
+          <ul class="checks">
+            ${list.map((li) => `<li>${rich(li)}</li>`).join("\n            ")}
+          </ul>` : ""}`).join("\n          ")}
+        </article>
+        <aside class="cs-aside">
+          <div class="cs-card">
+            <h2 class="cs-card__title">At a glance</h2>
+            <dl class="glance">
+              ${GLANCE.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("\n              ")}
+            </dl>
+          </div>
+          <div class="cs-card cs-card--dark">
+            <p class="cs-card__title">Tell me about your project</p>
+            <p>Send a short description. I reply within a day with questions and a written plan.</p>
+            <a class="btn btn--light btn--icon" href="/#contact"><span class="btn__circle btn__circle--dark" aria-hidden="true">${ROCKET}</span>Start a project</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
     <section class="container section">
       <div class="section__head reveal">
         <p class="chip-label"><span class="dot dot--dark" aria-hidden="true"></span>What you get</p>
@@ -451,6 +494,16 @@ ${header()}
 
     <section class="container section">
       <div class="section__head reveal">
+        <p class="chip-label"><span class="dot dot--dark" aria-hidden="true"></span>How it works</p>
+        <h2>How a project runs, step by step</h2>
+      </div>
+      <ol class="steps">
+        ${s.process.map(([h, p], i) => `<li class="step reveal"><span class="step__n">0${i + 1}</span><h3>${esc(h)}</h3><p>${rich(p)}</p></li>`).join("\n        ")}
+      </ol>
+    </section>
+
+    <section class="container section">
+      <div class="section__head reveal">
         <p class="chip-label"><span class="dot dot--dark" aria-hidden="true"></span>Proof</p>
         <h2>Projects I have shipped</h2>
       </div>
@@ -459,14 +512,24 @@ ${header()}
       </div>
     </section>
 
+    <section class="container section">
+      <div class="section__head reveal">
+        <p class="chip-label"><span class="dot dot--dark" aria-hidden="true"></span>More services</p>
+        <h2>Other ways I can help</h2>
+      </div>
+      <div class="svc-links">
+        ${others.map((o) => `<a class="svc-link reveal" href="/services/${o.slug}/"><span class="svc-link__icon">${SERVICE_ICONS[o.slug] || ""}</span><span class="svc-link__name">${esc(o.name)}</span><span class="svc-link__text">${esc(o.lead)}</span><span class="svc-link__more">See ${esc(lowerName(o.name))}</span></a>`).join("\n        ")}
+      </div>
+    </section>
+
     <section class="section container" id="faq">
       <div class="faq">
         <div class="faq__head reveal">
           <p class="chip-label"><span class="dot dot--dark" aria-hidden="true"></span>FAQ</p>
-          <h2>Questions about ${esc(s.name.toLowerCase())}</h2>
+          <h2>Questions about ${esc(lowerName(s.name))}</h2>
         </div>
         <div class="faq__list reveal">
-          ${s.faqs.map((f) => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("\n          ")}
+          ${faqs.map((f) => `<details><summary>${esc(f[0])}</summary><p>${rich(f[1])}</p></details>`).join("\n          ")}
         </div>
       </div>
     </section>
