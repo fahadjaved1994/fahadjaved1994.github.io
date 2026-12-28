@@ -268,10 +268,15 @@
       submit.disabled = true;
       label.textContent = "Sending…";
       setStatus("", "");
+      // FormSubmit can be slow: say so after a while, and give up after 70 seconds
+      var slowTimer = setTimeout(function () { setStatus("Still sending, this can take up to a minute…", ""); }, 12000);
+      var controller = "AbortController" in window ? new AbortController() : null;
+      var stopTimer = controller ? setTimeout(function () { controller.abort(); }, 70000) : null;
       fetch("https://formsubmit.co/ajax/fahadjaved1994@gmail.com", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(data)
+        body: JSON.stringify(data),
+        signal: controller ? controller.signal : undefined
       })
         .then(function (res) { return res.json().then(function (body) { return { ok: res.ok, body: body }; }); })
         .then(function (r) {
@@ -280,9 +285,24 @@
           setStatus("Thank you! Your message is on its way. I'll reply by email soon.", "ok");
         })
         .catch(function () {
-          setStatus("Sorry, the message could not be sent. Please email fahadjaved1994@gmail.com or use WhatsApp.", "error");
+          // Never lose the message: offer the same text by email or WhatsApp
+          var text = "Hi Fahad, I'm " + (data.name || "") + " (" + (data.email || "") + ").\n" +
+            (data.service ? "I need: " + data.service + "\n" : "") + (data.budget ? "Budget: " + data.budget + "\n" : "") + "\n" + (data.message || "");
+          setStatus("The form could not send just now. Your message is still here: send it with one tap instead.", "error");
+          var links = document.createElement("span");
+          links.className = "form__fallback";
+          var mail = document.createElement("a");
+          mail.href = "mailto:fahadjaved1994@gmail.com?subject=" + encodeURIComponent("Project enquiry from " + (data.name || "your portfolio")) + "&body=" + encodeURIComponent(text);
+          mail.textContent = "Send by email";
+          var wa = document.createElement("a");
+          wa.href = "https://wa.me/923344333222?text=" + encodeURIComponent(text);
+          wa.target = "_blank"; wa.rel = "noopener";
+          wa.textContent = "Send on WhatsApp";
+          links.appendChild(mail); links.appendChild(wa);
+          status.appendChild(links);
         })
         .then(function () {
+          clearTimeout(slowTimer); if (stopTimer) clearTimeout(stopTimer);
           submit.disabled = false;
           label.textContent = "Send message";
         });
