@@ -1406,3 +1406,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .form__fallback { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
 .form__fallback a { display: inline-flex; align-items: center; padding: 9px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; color: #fff; background: var(--ink); text-decoration: none; }
 .form__fallback a + a { background: #1f9d55; }
+
+/* ---------- Button icons (drawn, one per action) ---------- */
+.btn__circle .bi { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .3s ease; }
+.header__cta .btn__circle .bi { width: 16px; height: 16px; }
+.btn--icon:hover .btn__circle { transform: none; }
+.btn--icon:hover .bi--rocket, .btn--icon:hover .bi--send { transform: translate(2px, -2px); }
+.btn--icon:hover .bi--sparkles { transform: rotate(18deg) scale(1.08); }
+.btn--icon:hover .bi--home, .btn--icon:hover .bi--monitor, .btn--icon:hover .bi--phone, .btn--icon:hover .bi--plug, .btn--icon:hover .bi--grid { transform: scale(1.12); }
+.form__submit[disabled] .bi--send { animation: biFly 1.1s ease-in-out infinite; }
+@keyframes biFly { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(3px, -3px); } }
+@media (prefers-reduced-motion: reduce) { .bi { transition: none; } .form__submit[disabled] .bi--send { animation: none; } }

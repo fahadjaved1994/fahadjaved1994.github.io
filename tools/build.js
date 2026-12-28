@@ -77,7 +77,7 @@ function header() {
         <a href="/#faq">FAQ</a>
         <a href="/#contact" class="pillnav__cta-mobile">Start a project</a>
       </nav>
-      <a class="btn btn--dark btn--icon header__cta" href="/#contact"><span class="btn__circle" aria-hidden="true">↗</span>Start a project</a>
+      <a class="btn btn--dark btn--icon header__cta" href="/#contact"><span class="btn__circle" aria-hidden="true"><svg class="bi bi--rocket" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>Start a project</a>
       <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="pillnav" aria-label="Open menu"><span></span><span></span></button>
     </div>
   </header>`;
@@ -169,7 +169,7 @@ function ctaBand(title, text) {
           <p>${text}</p>
         </div>
         <div class="cta-band__actions">
-          <a class="btn btn--light btn--icon" href="/#contact"><span class="btn__circle btn__circle--dark" aria-hidden="true">↗</span>Start a project</a>
+          <a class="btn btn--light btn--icon" href="/#contact"><span class="btn__circle btn__circle--dark" aria-hidden="true"><svg class="bi bi--rocket" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>Start a project</a>
           <a class="btn btn--outline-light" href="${UPWORK}" target="_blank" rel="noopener">Hire me on Upwork ↗</a>
           <a class="btn btn--outline-light" href="${WHATSAPP}" target="_blank" rel="noopener">WhatsApp</a>
         </div>
@@ -358,7 +358,7 @@ ${header()}
           <div class="cs-card cs-card--dark">
             <p class="cs-card__title">Need something like ${esc(p.name)}?</p>
             <p>Tell me what you want to build. I reply within a day with questions and a plan.</p>
-            <a class="btn btn--light btn--icon" href="/#contact"><span class="btn__circle btn__circle--dark" aria-hidden="true">↗</span>Start a project</a>
+            <a class="btn btn--light btn--icon" href="/#contact"><span class="btn__circle btn__circle--dark" aria-hidden="true"><svg class="bi bi--rocket" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>Start a project</a>
           </div>
         </aside>
       </div>
@@ -372,7 +372,7 @@ ${galleryHtml}
       <div class="pgrid">
         ${related.map((r) => projectCard(r)).join("\n        ")}
       </div>
-      <p class="pgrid__all"><a class="btn btn--dark btn--icon" href="/work/"><span class="btn__circle" aria-hidden="true">→</span>All case studies</a></p>
+      <p class="pgrid__all"><a class="btn btn--dark btn--icon" href="/work/"><span class="btn__circle" aria-hidden="true"><svg class="bi bi--grid" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></span>All case studies</a></p>
     </section>
 
 ${ctaBand(`Have a project like ${esc(p.name)}?`, "Web, mobile or AI: send me a short description and get a written plan, timeline and estimate.")}
@@ -426,7 +426,7 @@ ${header()}
           <h1>${esc(s.h1)}</h1>
           <p class="cs-lead">${esc(s.lead)}</p>
           <div class="cs-cta">
-            <a class="btn btn--light btn--icon" href="/#contact"><span class="btn__circle btn__circle--dark" aria-hidden="true">↗</span>Start a project</a>
+            <a class="btn btn--light btn--icon" href="/#contact"><span class="btn__circle btn__circle--dark" aria-hidden="true"><svg class="bi bi--rocket" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>Start a project</a>
             <a class="btn btn--outline-light" href="${UPWORK}" target="_blank" rel="noopener">Hire me on Upwork ↗</a>
           </div>
         </div>
