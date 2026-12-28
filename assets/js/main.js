@@ -236,7 +236,7 @@
     reveals.forEach(function (el) { el.classList.add("is-visible"); });
   }
 
-  // Contact form: sends through FormSubmit to Fahad's inbox.
+  // Contact form: sends through Web3Forms to Fahad's inbox.
   var form = $("#contact-form");
   if (form) {
     var status = $("#form-status");
@@ -259,7 +259,7 @@
     };
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      if (form.elements._honey.value) return; // bot
+      if (form.elements.botcheck && form.elements.botcheck.checked) return; // bot
       if (!validate()) { setStatus("Please fill in your name, a valid email and a few words about the project.", "error"); return; }
       if (isLocal) { setStatus("Preview only: on the live site this message goes straight to Fahad's inbox.", "ok"); return; }
 
@@ -268,11 +268,12 @@
       submit.disabled = true;
       label.textContent = "Sending…";
       setStatus("", "");
-      // FormSubmit can be slow: say so after a while, and give up after 70 seconds
+      // If sending is slow, say so after a while, and give up after 45 seconds
       var slowTimer = setTimeout(function () { setStatus("Still sending, this can take up to a minute…", ""); }, 12000);
       var controller = "AbortController" in window ? new AbortController() : null;
-      var stopTimer = controller ? setTimeout(function () { controller.abort(); }, 70000) : null;
-      fetch("https://formsubmit.co/ajax/fahadjaved1994@gmail.com", {
+      var stopTimer = controller ? setTimeout(function () { controller.abort(); }, 45000) : null;
+      delete data.redirect; // only for the no-JavaScript fallback
+      fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(data),
@@ -280,7 +281,7 @@
       })
         .then(function (res) { return res.json().then(function (body) { return { ok: res.ok, body: body }; }); })
         .then(function (r) {
-          if (!r.ok || String(r.body.success) === "false") throw new Error(r.body.message || "Send failed");
+          if (!r.ok || r.body.success !== true) throw new Error(r.body.message || "Send failed");
           form.reset();
           setStatus("Thank you! Your message is on its way. I'll reply by email soon.", "ok");
         })

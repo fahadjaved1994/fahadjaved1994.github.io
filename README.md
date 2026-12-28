@@ -5,7 +5,7 @@ Personal portfolio of Fahad Javed, senior full-stack & AI developer (React, Next
 - Domain: https://fahadjaved.is-a.dev (GitHub Pages address: https://fahadjaved1994.github.io)
 - Stack: plain HTML, CSS and JavaScript. No dependencies. One small Node script builds the
   case-study and service pages (`node tools/build.js`).
-- Hosting: GitHub Pages (free). Contact form: FormSubmit (free, no account).
+- Hosting: GitHub Pages (free). Contact form: Web3Forms (free plan, 250 messages a month).
 
 ## Files
 
@@ -49,9 +49,9 @@ That writes its case-study page, adds it to the sitemap, llms.txt and the work i
 
 ## Contact form
 
-Messages go to fahadjaved1994@gmail.com through https://formsubmit.co.
-The **first** message sent from the live site triggers an activation email from FormSubmit:
-open it and click **Activate Form** once. After that every message arrives directly.
+Messages go to fahadjaved1994@gmail.com through https://web3forms.com (account: that Gmail).
+The form's `access_key` in index.html is public by design: it can only send mail to that inbox.
+If sending fails or takes over 45 s, the form offers the same message by email or WhatsApp.
 On localhost the form only shows a preview note and sends nothing.
 
 ## Run locally
