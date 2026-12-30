@@ -637,7 +637,7 @@
               <li>Twilio SMS and Google People, Maps and Places APIs</li>
               <li>Cron jobs, sync jobs and reliable background queues</li>
             </ul>
-            <a class="btn btn--dark btn--icon" href="#contact"><span class="btn__circle" aria-hidden="true"><svg class="bi bi--plug" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></span>Discuss an integration</a>
+            <a class="btn btn--dark btn--icon" href="#contact-payments"><span class="btn__circle" aria-hidden="true"><svg class="bi bi--plug" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></span>Discuss an integration</a>
             <a class="svc__more" href="/services/payments-integrations/">Payments &amp; integrations in detail <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -977,7 +977,7 @@
             </ul>
             <div class="calls__cta">
               <a class="btn btn--mint" href="work/ai-call-analytics-platform/">Read the case study</a>
-              <a class="btn btn--outline-light" href="#contact">Build something similar</a>
+              <a class="btn btn--outline-light" href="#contact-ai">Build something similar</a>
             </div>
             <p class="calls__note">Team project: I was a full-stack developer on it. The product name is left out and the screens use made-up data.</p>
           </div>
@@ -1202,7 +1202,7 @@
         <div class="contact__info">
           <p class="chip-label chip-label--dark"><span class="dot" aria-hidden="true"></span>Available for new projects</p>
           <h2 id="contact-title">Tell me about your project</h2>
-          <p>Share a few lines about what you need. Your message comes straight to my inbox, and I reply by email.</p>
+          <p>Tap what you need, add a few lines, and send. Your message comes straight to my inbox, and I reply by email within 24 hours.</p>
           <ul class="channels">
             <li><a href="mailto:fahadjaved1994@gmail.com"><span class="channels__icon" aria-hidden="true">@</span><span><small>Email</small>fahadjaved1994@gmail.com</span></a></li>
             <li><a href="https://wa.me/923344333222?text=Hi%20Fahad%2C%20I%20found%20your%20portfolio%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener"><span class="channels__icon channels__icon--wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg></span><span><small>WhatsApp</small>+92 334 4333222</span></a></li>
@@ -1218,33 +1218,44 @@
           <input type="hidden" name="from_name" value="Portfolio contact form">
           <input type="hidden" name="redirect" value="https://fahadjaved.is-a.dev/thanks.html">
           <input type="checkbox" name="botcheck" class="form__honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+          <span class="form__anchor" id="contact-ai"></span><span class="form__anchor" id="contact-web"></span><span class="form__anchor" id="contact-mobile"></span><span class="form__anchor" id="contact-payments"></span>
 
+          <fieldset class="pick">
+            <legend>I am looking to</legend>
+            <div class="pick__chips">
+              <label class="pick__chip"><input type="radio" name="Looking to" value="Start a new project"><span>Start a new project</span></label>
+              <label class="pick__chip"><input type="radio" name="Looking to" value="Improve an existing app"><span>Improve an existing app</span></label>
+              <label class="pick__chip"><input type="radio" name="Looking to" value="Add AI to my product"><span>Add AI to my product</span></label>
+              <label class="pick__chip"><input type="radio" name="Looking to" value="Extend my team"><span>Extend my team</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="pick">
+            <legend>Expertise I need <small>Pick one or more</small></legend>
+            <div class="pick__chips">
+              <label class="pick__chip pick__chip--multi"><input type="checkbox" name="Expertise" value="AI &amp; RAG" data-need="ai"><span>AI &amp; RAG</span></label>
+              <label class="pick__chip pick__chip--multi"><input type="checkbox" name="Expertise" value="Web app / SaaS" data-need="web"><span>Web app / SaaS</span></label>
+              <label class="pick__chip pick__chip--multi"><input type="checkbox" name="Expertise" value="Mobile app" data-need="mobile"><span>Mobile app</span></label>
+              <label class="pick__chip pick__chip--multi"><input type="checkbox" name="Expertise" value="Payments &amp; APIs" data-need="payments"><span>Payments &amp; APIs</span></label>
+              <label class="pick__chip pick__chip--multi"><input type="checkbox" name="Expertise" value="Other"><span>Other</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="pick">
+            <legend>Project budget (USD)</legend>
+            <div class="pick__chips">
+              <label class="pick__chip"><input type="radio" name="Budget" value="Under $1,000"><span>Under $1k</span></label>
+              <label class="pick__chip"><input type="radio" name="Budget" value="$1,000 – $5,000"><span>$1k – 5k</span></label>
+              <label class="pick__chip"><input type="radio" name="Budget" value="$5,000 – $15,000"><span>$5k – 15k</span></label>
+              <label class="pick__chip"><input type="radio" name="Budget" value="$15,000+"><span>$15k+</span></label>
+              <label class="pick__chip"><input type="radio" name="Budget" value="Not sure yet"><span>Not sure yet</span></label>
+            </div>
+          </fieldset>
+
+          <p class="form__group">Contact information</p>
           <div class="form__row">
             <label class="field"><span>Your name *</span><input type="text" name="name" autocomplete="name" required maxlength="80" placeholder="Jane Smith"></label>
             <label class="field"><span>Email *</span><input type="email" name="email" autocomplete="email" required maxlength="120" placeholder="jane@company.com"></label>
           </div>
-          <div class="form__row">
-            <label class="field"><span>What do you need?</span>
-              <select name="service">
-                <option>AI / RAG application</option>
-                <option>Web app or SaaS</option>
-                <option>Mobile app (iOS &amp; Android)</option>
-                <option>Payments or API integration</option>
-                <option>Fix or improve an existing app</option>
-                <option>Something else</option>
-              </select>
-            </label>
-            <label class="field"><span>Budget</span>
-              <select name="budget">
-                <option>Not sure yet</option>
-                <option>Under $1,000</option>
-                <option>$1,000 – $5,000</option>
-                <option>$5,000 – $15,000</option>
-                <option>$15,000+</option>
-              </select>
-            </label>
-          </div>
-          <label class="field"><span>Project details *</span><textarea name="message" rows="5" required maxlength="4000" placeholder="What are you building, who is it for, and when do you need it?"></textarea></label>
+          <label class="field"><span>Project details *</span><textarea name="message" rows="4" required maxlength="4000" placeholder="What should it do, who is it for, and when do you need it?"></textarea></label>
           <button class="btn btn--dark btn--icon form__submit" type="submit"><span class="btn__circle" aria-hidden="true"><svg class="bi bi--send" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></span><span class="form__label">Send message</span></button>
           <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
         </form>

@@ -264,7 +264,10 @@
       if (isLocal) { setStatus("Preview only: on the live site this message goes straight to Fahad's inbox.", "ok"); return; }
 
       var data = {};
-      new FormData(form).forEach(function (value, key) { data[key] = value; });
+      // Chips with the same name (Expertise) are joined into one line
+      new FormData(form).forEach(function (value, key) { data[key] = data[key] ? data[key] + ", " + value : value; });
+      var picked = [data["Looking to"], data.Expertise].filter(Boolean).join(" · ");
+      if (picked) data.subject = "New project enquiry: " + picked;
       submit.disabled = true;
       label.textContent = "Sending…";
       setStatus("", "");
@@ -288,7 +291,8 @@
         .catch(function () {
           // Never lose the message: offer the same text by email or WhatsApp
           var text = "Hi Fahad, I'm " + (data.name || "") + " (" + (data.email || "") + ").\n" +
-            (data.service ? "I need: " + data.service + "\n" : "") + (data.budget ? "Budget: " + data.budget + "\n" : "") + "\n" + (data.message || "");
+            (data["Looking to"] ? "Looking to: " + data["Looking to"] + "\n" : "") + (data.Expertise ? "Expertise: " + data.Expertise + "\n" : "") +
+            (data.Budget ? "Budget: " + data.Budget + "\n" : "") + "\n" + (data.message || "");
           setStatus("The form could not send just now. Your message is still here: send it with one tap instead.", "error");
           var links = document.createElement("span");
           links.className = "form__fallback";
@@ -310,6 +314,19 @@
     });
     $$("[required]", form).forEach(function (el) {
       el.addEventListener("input", function () { el.closest(".field").classList.remove("is-invalid"); el.removeAttribute("aria-invalid"); });
+    });
+
+    // Links such as /#contact-ai arrive with that expertise chip already chosen
+    var pickFromHash = function (hash) {
+      var m = /^#contact-(ai|web|mobile|payments)$/.exec(hash || "");
+      var box = m && $('input[data-need="' + m[1] + '"]', form);
+      if (box) box.checked = true;
+    };
+    pickFromHash(location.hash);
+    window.addEventListener("hashchange", function () { pickFromHash(location.hash); });
+    document.addEventListener("click", function (e) {
+      var link = e.target.closest && e.target.closest('a[href^="#contact-"]');
+      if (link) pickFromHash(link.getAttribute("href"));
     });
   }
 })();
